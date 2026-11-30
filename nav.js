@@ -40,14 +40,14 @@
     },
     {
       label: 'Illuminations',
-      url: '/illuminations/',
+      url: 'https://illuminations.intelligencereport.info/',
       items: [
-        { label: 'All Illuminations',         url: '/illuminations/' },
-        { label: 'Romans 1:16–17',             url: '/illuminations/romans_1_16-17.html' },
-        { label: 'Forty Things at Salvation',  url: '/illuminations/forty_things.html' },
-        { label: 'Chapter 33 — φθόνος/φόνος',     url: '/illuminations/chapter_33.html' },
-        { label: 'Know, Reckon, Yield',            url: '/illuminations/know_reckon_yield.html' },
-        { label: 'Eternal Security — Ten Approaches', url: '/illuminations/eternal_security.html' },
+        { label: 'All Illuminations',         url: 'https://illuminations.intelligencereport.info/' },
+        { label: 'Romans 1:16–17',             url: 'https://illuminations.intelligencereport.info/romans_1_16-17.html' },
+        { label: 'Forty Things at Salvation',  url: 'https://illuminations.intelligencereport.info/forty_things.html' },
+        { label: 'Chapter 33 — φθόνος/φόνος',     url: 'https://illuminations.intelligencereport.info/chapter_33.html' },
+        { label: 'Know, Reckon, Yield',            url: 'https://illuminations.intelligencereport.info/know_reckon_yield.html' },
+        { label: 'Eternal Security — Ten Approaches', url: 'https://illuminations.intelligencereport.info/eternal_security.html' },
       ]
     },
     {
