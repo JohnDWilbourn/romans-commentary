@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://commentary.intelligencereport.info/sitemap.xml
