@@ -219,7 +219,7 @@
           active.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
         }
       });
-    }, { rootMargin: '-10% 0px -85% 0px', threshold: 0 });
+    }, { rootMargin: '0px 0px -85% 0px', threshold: 0 });
 
     headings.forEach(h => observer.observe(h));
   }

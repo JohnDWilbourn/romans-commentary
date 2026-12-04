@@ -22,6 +22,12 @@
   /* --gold: #your-color; */
 }
 
+/* ── JUMP TARGETS ───────────────────────────────────────────── */
+/* A sidebar link lands its heading below the sticky top bar, not under it */
+h1[id], h2[id], h3[id] {
+  scroll-margin-top: calc(var(--site-top-nav-h) + 1rem);
+}
+
 /* ── DARK MODE SLOT ─────────────────────────────────────────── */
 /* EXPANSION SLOT: uncomment and customize for dark/night mode */
 /*
