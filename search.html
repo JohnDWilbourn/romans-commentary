@@ -709,7 +709,7 @@ function renderResults(results, q) {
 
   let html = '';
   const groupDefs = [
-    { key: 'heading',    label: 'Chapter & Section Headings' },
+    { key: 'heading',    label: 'Section Headings' },
     { key: 'blockquote', label: 'Block Quotations' },
     { key: 'body',     label: 'Commentary Passages' },
     { key: 'glossary', label: 'Glossary Entries' },
@@ -728,7 +728,7 @@ function renderResults(results, q) {
       const href     = rec.vol === 'illumination'
         ? (anchor ? `${rec.url}#${encodeURIComponent(anchor)}` : rec.url)
         : (anchor ? `${file}#${encodeURIComponent(anchor)}` : file);
-      const chapter  = rec.chapter || '';
+      const chapter  = rec.chapter ? (rec.vol === 'illumination' ? rec.chapter : 'Section ' + rec.chapter) : '';
       const section  = rec.section || '';
 
       const breadcrumb = `
