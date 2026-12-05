@@ -30,6 +30,14 @@ body{font-family:'EB Garamond',Georgia,serif;background:var(--parchment);color:v
 #site-bar a{font-family:'Cinzel',serif;font-size:0.72rem;letter-spacing:0.14em;color:rgba(248,243,236,0.7);text-decoration:none;padding:11px 18px;border-right:1px solid rgba(184,151,42,0.25);text-transform:uppercase;transition:color 0.2s,background 0.2s;}
 #site-bar a:first-child{border-left:1px solid rgba(184,151,42,0.25);}
 #site-bar a:hover,#site-bar a.active{color:#d4b84a;background:rgba(184,151,42,0.08);}
+#site-bar .vol-menu{position:relative;}
+#site-bar .vol-menu summary{list-style:none;cursor:pointer;font-family:'Cinzel',serif;font-size:0.72rem;letter-spacing:0.14em;color:rgba(248,243,236,0.7);padding:11px 18px;border-right:1px solid rgba(184,151,42,0.25);text-transform:uppercase;}
+#site-bar .vol-menu summary::-webkit-details-marker{display:none;}
+#site-bar .vol-menu summary::after{content:" \25BE";}
+#site-bar .vol-menu[open] summary,#site-bar .vol-menu summary:hover{color:#d4b84a;background:rgba(184,151,42,0.08);}
+#site-bar .vol-list{position:absolute;top:100%;left:0;background:#1a1410;border:1px solid #b8972a;display:grid;grid-template-columns:1fr 1fr;min-width:300px;z-index:300;}
+#site-bar .vol-list a{border-right:none;border-bottom:1px solid rgba(184,151,42,0.15);padding:9px 14px;white-space:nowrap;}
+#site-bar .vol-list a:first-child{border-left:none;}
 
 /* ── MASTHEAD ── */
 .masthead{background:var(--ink);color:var(--parchment);text-align:center;padding:70px 40px 60px;position:relative;overflow:hidden;}
@@ -149,9 +157,27 @@ blockquote cite{display:block;font-style:normal;font-size:0.82rem;color:var(--go
 
 <div id="site-bar">
   <a href="https://home.intelligencereport.info/">Home</a>
-  <a href="Romans_Road.html">Volume I</a>
-  <a href="Romans_Road_2.html">Volume II</a>
-  <a href="Romans_Road_3.html">Volume III</a>
+  <details class="vol-menu">
+    <summary>Volumes</summary>
+    <div class="vol-list">
+      <a href="Romans_Road.html">Volume I</a>
+      <a href="Romans_Road_2.html">Volume II</a>
+      <a href="Romans_Road_3.html">Volume III</a>
+      <a href="Romans_Road_4.html">Volume IV</a>
+      <a href="Romans_Road_5.html">Volume V</a>
+      <a href="Romans_Road_6.html">Volume VI</a>
+      <a href="Romans_Road_7.html">Volume VII</a>
+      <a href="Romans_Road_8.html">Volume VIII</a>
+      <a href="Romans_Road_9.html">Volume IX</a>
+      <a href="Romans_Road_10.html">Volume X</a>
+      <a href="Romans_Road_11.html">Volume XI</a>
+      <a href="Romans_Road_12.html">Volume XII</a>
+      <a href="Romans_Road_13.html">Volume XIII</a>
+      <a href="Romans_Road_14.html">Volume XIV</a>
+      <a href="Romans_Road_15.html">Volume XV</a>
+      <a href="Romans_Road_16.html">Volume XVI</a>
+    </div>
+  </details>
   <a href="illuminations/">Illuminations</a>
   <a href="search.html">Search</a>
   <a href="greek-guide.html">Greek Guide</a>
