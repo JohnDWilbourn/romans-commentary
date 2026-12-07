@@ -1,0 +1,23 @@
+{
+  "id": "/greek-app/",
+  "name": "NT Greek Usage Guide — Romans",
+  "short_name": "Greek Guide",
+  "description": "Grammatical categories in Paul's Greek, organized by usage, with examples from Romans 1–16, and the manuscript evidence for every verse.",
+  "start_url": "/greek-app/",
+  "scope": "/greek-app/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1f2a4a",
+  "theme_color": "#1f2a4a",
+  "categories": ["books", "education"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Find a verse", "url": "/greek-app/#/" },
+    { "name": "Search", "url": "/greek-app/#/find" }
+  ]
+}
