@@ -96,6 +96,7 @@ body {
 /* Volume navigation tabs */
 #vol-nav {
   display: flex;
+  flex-wrap: wrap;
   border-bottom: 1px solid #3a2e1a;
 }
 
@@ -112,7 +113,9 @@ body {
   border-right: 1px solid #3a2e1a;
 }
 
-#vol-nav a:last-child { border-right: none; }
+#vol-nav a { flex: 0 0 12.5%; box-sizing: border-box; min-width: 0; }
+#vol-nav a:nth-child(-n+8) { border-bottom: 1px solid #3a2e1a; }
+#vol-nav a:nth-child(8n), #vol-nav a:last-child { border-right: none; }
 #vol-nav a:hover { color: var(--gold); background: var(--ink-soft); }
 #vol-nav a.active { color: var(--gold); background: var(--ink-soft); }
 

@@ -586,6 +586,9 @@ function search(q) {
   const terms   = qLower.split(/\s+/).filter(t => t.length > 1);
   const types   = detectQueryType(exactPhrase ? qLower : q);
   const results = [];
+  const vm = types.includes('verse') ? /\brom(?:ans)?\.?\s*(\d+):(\d+)/i.exec(q) : null;
+  const verseRef = vm ? { c: +vm[1], v: +vm[2],
+    re: new RegExp('\\brom(?:ans)?\\.?\\s*' + vm[1] + ':' + vm[2] + '(?!\\d)', 'i') } : null;
 
   for (const rec of INDEX) {
     // Volume filter
@@ -620,12 +623,16 @@ function search(q) {
     const searchText = rec.text?.toLowerCase() || '';
     let score = 0;
 
-    // Verse reference match — exact verse detected in record
-    if (types.includes('verse') && rec.verses?.length) {
-      const verseMatch = rec.verses.some(v =>
-        v.toLowerCase().replace(/\s+/g,'').includes(qLower.replace(/\s+/g,''))
-      );
+    // Verse reference match — same chapter, verse inside the record's range
+    if (verseRef) {
+      const verseMatch = (rec.verses || []).some(v => {
+        const m = /^romans\s*(\d+):(\d+)[a-e]?(?:\s*[–-]\s*(\d+))?/i.exec(v.trim());
+        if (!m || +m[1] !== verseRef.c) return false;
+        const lo = +m[2], hi = m[3] ? +m[3] : lo;
+        return verseRef.v >= lo && verseRef.v <= hi;
+      });
       if (verseMatch) score += 100;
+      else if (verseRef.re.test(rec.text || '')) score += 40;
     }
 
     // Greek/Hebrew exact match
@@ -648,8 +655,8 @@ function search(q) {
       else continue;
     }
 
-    // All-terms phrase match (unquoted only)
-    if (!exactPhrase && score === 0) {
+    // All-terms phrase match (unquoted only; not for a verse reference)
+    if (!exactPhrase && !verseRef && score === 0) {
       const allMatch = terms.every(t => searchText.includes(t));
       if (allMatch) score += terms.length > 1 ? 50 : 20;
       else {
