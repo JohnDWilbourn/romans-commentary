@@ -5,7 +5,7 @@
    client to drop old cached blobs immediately.
    ============================================================ */
 
-const CACHE_NAME = 'romans-road-v39';
+const CACHE_NAME = 'romans-road-v40';
 
 const CORE_ASSETS = [
   '/',
