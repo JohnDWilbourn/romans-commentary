@@ -174,7 +174,7 @@ Every chapter docx uses these styles (from Romans1.docx template):
 - **Central axis of Romans:** δικαιοσύνη θεοῦ = justice of God (not "righteousness")
 - **Three adjustments:** salvation, rebound (1 John 1:9), maturity
 - **Rebound:** naming known sins to God — not performance, not emotion
-- **μετανοέω:** change of mind — NOT "repentance" in the performative sense
+- **μετάνοια (metanoia):** a gift of God that makes the Gospel clear at first and then makes Doctrine effective, left lobe to right lobe; kept as the Greek form transliterated, never rendered "repent" or "change of mind"
 - **No Lucifer/Isaiah 14** — Angelic Conflict built on Ezekiel 28, Rev 12, John 8:44
 - **LXX-first** for Paul's OT citations
 - **NA28** as critical text, not Textus Receptus
